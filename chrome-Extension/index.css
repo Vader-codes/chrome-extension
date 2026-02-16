@@ -20,6 +20,19 @@ button {
   font-weight: bolder;
   padding: 5px 10px;
 }
+#del-btn {
+  background-color: white;
+  color: rgb(78, 193, 78);
+  border: 1px solid rgb(78, 193, 78);
+  font-style: normal;
+  padding: 5px 10px;
+}
+
+#save-btn {
+  font-style: normal;
+  padding: 5px 10px;
+}
+
 #box {
   height: 100px;
   width: 100px;
